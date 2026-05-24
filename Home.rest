@@ -1,5 +1,3 @@
-Welcome to the NEURAL-AURORA wiki!
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
